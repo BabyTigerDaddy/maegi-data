@@ -1,6 +1,24 @@
 {
- "count": 167,
+ "count": 168,
  "events": [
+  {
+   "amount": null,
+   "capRatio": null,
+   "code": "000720",
+   "date": "2026-12-15",
+   "direction": "줄임",
+   "name": "현대건설",
+   "priceAsOf": "2026-12-14",
+   "priceBase": 80200,
+   "priceChange": 0.0,
+   "priceLast": 80200,
+   "purpose": null,
+   "ratio": 9.38,
+   "ratioChange": -0.84,
+   "rceptNo": "20261215000025",
+   "source": "국민연금",
+   "type": "대량보유"
+  },
   {
    "amount": 999999840,
    "capRatio": 7.07,
@@ -3008,5 +3026,5 @@
    "type": "자사주취득"
   }
  ],
- "version": "2026-12-14"
+ "version": "2026-12-16"
 }
