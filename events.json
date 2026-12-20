@@ -2690,10 +2690,10 @@
    "date": "2026-10-02",
    "direction": "줄임",
    "name": "신세계",
-   "priceAsOf": null,
-   "priceBase": null,
-   "priceChange": null,
-   "priceLast": null,
+   "priceAsOf": "2026-12-18",
+   "priceBase": 332000,
+   "priceChange": -23.8,
+   "priceLast": 253000,
    "purpose": null,
    "ratio": 11.52,
    "ratioChange": -1.18,
@@ -3026,5 +3026,5 @@
    "type": "자사주취득"
   }
  ],
- "version": "2026-12-19"
+ "version": "2026-12-20"
 }
